@@ -1,0 +1,44 @@
+[
+  {
+    "id": "account_001",
+    "name": "Standard Enterprise Account Health Brief (Omni Consumer Products ACC-3336)",
+    "account_id": "ACC-3336",
+    "expected": {
+      "company": "Omni Consumer Products",
+      "exact_quote_required": true
+    }
+  },
+  {
+    "id": "account_002",
+    "name": "Healthy Account With Minimal Escalations (Cyberdyne Systems ACC-1785)",
+    "account_id": "ACC-1785",
+    "expected": {
+      "exact_quote_required": true
+    }
+  },
+  {
+    "id": "account_003",
+    "name": "High ARR At-Risk Account (Gavin Belson Co ACC-7397)",
+    "account_id": "ACC-7397",
+    "expected": {
+      "exact_quote_required": true
+    }
+  },
+  {
+    "id": "account_004",
+    "name": "Non-Existent Account Error Handling",
+    "account_id": "ACC-99999",
+    "expected": {
+      "should_fail": true,
+      "error_code": 404
+    }
+  },
+  {
+    "id": "account_005",
+    "name": "Account Brief Determinism Check",
+    "account_id": "ACC-3336",
+    "expected": {
+      "check_determinism": true
+    }
+  }
+]

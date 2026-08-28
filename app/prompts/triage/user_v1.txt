@@ -1,0 +1,43 @@
+Analyze the following support ticket.
+
+<ticket>
+Subject: {subject}
+Body: {body}
+</ticket>
+
+<knowledge_base_evidence>
+{retrieved_kb_chunks}
+</knowledge_base_evidence>
+
+## Allowed Product Areas
+{product_areas}
+
+## Allowed Issue Categories
+{issue_categories}
+
+## Allowed Urgency Levels
+P1
+P2
+P3
+P4
+
+## Allowed Responder Teams
+{responder_teams}
+
+Return a structured triage response in valid JSON according to the schema:
+{{
+  "product_area": "string",
+  "issue_category": "string",
+  "urgency_tier": "P1|P2|P3|P4",
+  "reasoning": "string",
+  "known_issue_match": boolean,
+  "relevant_kb_docs": [
+    {{
+      "title": "string",
+      "path": "string",
+      "relevance_score": number
+    }}
+  ],
+  "recommended_responder_team": "string",
+  "draft_first_response": "string"
+}}

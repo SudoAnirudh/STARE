@@ -1,0 +1,32 @@
+Create an account health brief for Account ID: {account_id}
+
+<account_summary>
+{account_summary}
+</account_summary>
+
+<tickets_90_days>
+{tickets_90_days}
+</tickets_90_days>
+
+<extracted_risk_evidence>
+{extracted_risk_evidence}
+</extracted_risk_evidence>
+
+Generate the required three-section account brief in valid JSON matching:
+{{
+  "account_id": "{account_id}",
+  "company": "string",
+  "executive_summary": "string (3-5 sentences)",
+  "open_risks_and_flagged_issues": [
+    {{
+      "risk": "string",
+      "severity": "High|Medium|Low",
+      "ticket_id": "string",
+      "direct_quote": "exact quote from source ticket",
+      "explanation": "string"
+    }}
+  ],
+  "recommended_talking_points": [
+    "string"
+  ]
+}}
